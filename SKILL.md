@@ -1,20 +1,23 @@
 ---
 name: doublestack-write-ll-spotlights
-description: Write clean HTML or Markdown local business spotlight copy from owner details, existing drafts, Voice of Customer research files, reviews, and website copy. Ask for any missing information before drafting.
+description: Write or refine clean HTML or Markdown local business spotlight copy from owner details, existing drafts, Voice of Customer research files, reviews, and website copy. Ask for any missing information before drafting.
 ---
 
 # Write DoubleStack Local Legends Spotlights
 
-Use this skill when the user wants a local business description that feels personal, is grounded in customer reviews and Voice of Customer research, and is ready to paste into a website. Also use it when the user supplies an existing draft that should be refined instead of rewritten from scratch.
+Use this skill when the user wants a local business description that feels personal, is grounded in customer reviews and Voice of Customer research, and is ready to paste into a website. Also use it when the user supplies an existing writeup that should be checked, lightly revised, and formatted for the final business profile instead of rewritten from scratch.
 
 `references/original_prompt.md` preserves the Claude based source prompt. This file is the Codex compatible version and is the one to follow for behavior and output rules.
 `references/Local Legends.md` provides additional context about the Local Legends community and website mission. Use it as background when shaping the spotlight angle and voice.
 
 ## Preferred workflow
 
-Ask the user to provide a Voice of Customer research file first, ideally a `.md` or `.txt` document or pasted notes. Use it as the primary source of customer language, positioning insight, and review themes before drafting the spotlight.
+1. If the user provides an existing writeup, treat that text as the primary starting point.
+2. Check it against the provided facts, reviews, website copy, and Voice of Customer notes.
+3. Make only the smallest changes needed to correct structure, headings, clarity, and compliance with the skill rules.
+4. Return the cleaned-up spotlight in the requested format, ready to paste.
 
-If the user provides an existing writeup or draft, treat that text as the primary starting point. Preserve the wording, order, and structure as much as possible, and only make the smallest changes needed to improve clarity, correct obvious issues, align with the skill rules, and fit the Local Legends voice.
+If there is no existing writeup, ask the user to provide a Voice of Customer research file first, ideally a `.md` or `.txt` document or pasted notes. Use it as the primary source of customer language, positioning insight, and review themes before drafting the spotlight.
 
 ## Intake first
 
@@ -52,7 +55,7 @@ If any required detail is missing, ask for it before drafting. Do not guess, fil
 8. Do not include the business address.
 9. Do not include markdown fences, notes, or explanations outside the requested format.
 10. Use the Local Legends community context to make the profile feel aligned with the website's purpose and audience.
-11. If the user provides a draft, keep it as close as possible to the original and only make surgical edits for quality, accuracy, and compliance.
+11. If the user provides a draft, keep it as close as possible to the original and only make surgical edits for quality, accuracy, compliance, and heading or section cleanup.
 
 ## Writing rules
 
@@ -76,7 +79,7 @@ If any required detail is missing, ask for it before drafting. Do not guess, fil
 3. Add a section grounded in customer review themes.
 4. Use headings that help SEO without sounding stuffed.
 5. Close with a steady summary that reinforces trust and the owner's role.
-6. When refining an existing draft, preserve its structure unless a small change is needed to fix a problem or improve flow.
+6. When refining an existing draft, preserve its structure and section order unless a small change is needed to fix a problem, improve flow, or correct the headings for the final business profile format.
 
 ## Short form override
 

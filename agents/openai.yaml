@@ -1,7 +1,7 @@
 interface:
   display_name: "Write DoubleStack Local Legends Spotlights"
   short_description: "Personal spotlight copy for local legends"
-  default_prompt: "Use $doublestack-write-ll-spotlights to gather the business facts, ask for a Voice of Customer research .md or .txt file or an existing draft first when available, use the Local Legends community context when relevant, ask for any missing details, and write or lightly refine clean HTML or Markdown spotlight copy in the requested length."
+  default_prompt: "Use $doublestack-write-ll-spotlights to gather the business facts, treat any existing writeup as the starting point and lightly refine it into the final business profile format, ask for a Voice of Customer research .md or .txt file when needed, use the Local Legends community context when relevant, ask for any missing details, and write clean HTML or Markdown spotlight copy in the requested length."
 
 policy:
   allow_implicit_invocation: true
