@@ -7,7 +7,11 @@ description: Write clean HTML or Markdown local business spotlight copy from own
 
 Use this skill when the user wants a local business description that feels personal, is grounded in customer reviews, and is ready to paste into a website.
 
+`references/original_prompt.md` preserves the Claude based source prompt. This file is the Codex compatible version and is the one to follow for behavior and output rules.
+
 ## Intake first
+
+Read [references/original_prompt.md](references/original_prompt.md) before drafting and treat it as the source prompt template.
 
 Before writing, confirm the following facts from the user or from source material they already provided:
 
