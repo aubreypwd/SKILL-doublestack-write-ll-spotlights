@@ -8,6 +8,11 @@ description: Write clean HTML or Markdown local business spotlight copy from own
 Use this skill when the user wants a local business description that feels personal, is grounded in customer reviews, and is ready to paste into a website.
 
 `references/original_prompt.md` preserves the Claude based source prompt. This file is the Codex compatible version and is the one to follow for behavior and output rules.
+`references/Local Legends.md` provides additional context about the Local Legends community and website mission. Use it as background when shaping the spotlight angle and voice.
+
+## Preferred workflow
+
+When possible, recommend that the user create a Voice of Customer research markdown report first with `$doublestack-voc-research`. If that report already exists, use it as a source of review language and positioning insight before drafting the spotlight.
 
 ## Intake first
 
@@ -26,8 +31,9 @@ Before writing, confirm the following facts from the user or from source materia
 9. Background about the owner, if available
 10. At least three customer reviews
 11. Website copy from the homepage and about page, if available
-12. Desired length, if the user wants the short version
-13. Desired output format, if the user wants Markdown instead of HTML
+12. A Voice of Customer research markdown report path, if one already exists
+13. Desired length, if the user wants the short version
+14. Desired output format, if the user wants Markdown instead of HTML
 
 If any required detail is missing, ask for it before drafting. Do not guess, fill gaps, or invent details. If several items are missing, ask for them in one message rather than one by one.
 
@@ -42,6 +48,7 @@ If any required detail is missing, ask for it before drafting. Do not guess, fil
 7. Use `h2` headings with SEO friendly keywords every one to two paragraphs.
 8. Do not include the business address.
 9. Do not include markdown fences, notes, or explanations outside the requested format.
+10. Use the Local Legends community context to make the profile feel aligned with the website's purpose and audience.
 
 ## Writing rules
 
