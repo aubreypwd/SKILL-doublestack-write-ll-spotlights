@@ -1,18 +1,20 @@
 ---
 name: doublestack-write-ll-spotlights
-description: Write clean HTML or Markdown local business spotlight copy from owner details, reviews, and website copy. Ask for any missing information before drafting.
+description: Write clean HTML or Markdown local business spotlight copy from owner details, existing drafts, Voice of Customer research files, reviews, and website copy. Ask for any missing information before drafting.
 ---
 
 # Write DoubleStack Local Legends Spotlights
 
-Use this skill when the user wants a local business description that feels personal, is grounded in customer reviews, and is ready to paste into a website.
+Use this skill when the user wants a local business description that feels personal, is grounded in customer reviews and Voice of Customer research, and is ready to paste into a website. Also use it when the user supplies an existing draft that should be refined instead of rewritten from scratch.
 
 `references/original_prompt.md` preserves the Claude based source prompt. This file is the Codex compatible version and is the one to follow for behavior and output rules.
 `references/Local Legends.md` provides additional context about the Local Legends community and website mission. Use it as background when shaping the spotlight angle and voice.
 
 ## Preferred workflow
 
-When possible, recommend that the user create a Voice of Customer research markdown report first with `$doublestack-voc-research`. If that report already exists, use it as a source of review language and positioning insight before drafting the spotlight.
+Ask the user to provide a Voice of Customer research file first, ideally a `.md` or `.txt` document or pasted notes. Use it as the primary source of customer language, positioning insight, and review themes before drafting the spotlight.
+
+If the user provides an existing writeup or draft, treat that text as the primary starting point. Preserve the wording, order, and structure as much as possible, and only make the smallest changes needed to improve clarity, correct obvious issues, align with the skill rules, and fit the Local Legends voice.
 
 ## Intake first
 
@@ -31,9 +33,10 @@ Before writing, confirm the following facts from the user or from source materia
 9. Background about the owner, if available
 10. At least three customer reviews
 11. Website copy from the homepage and about page, if available
-12. A Voice of Customer research markdown report path, if one already exists
-13. Desired length, if the user wants the short version
-14. Desired output format, if the user wants Markdown instead of HTML
+12. Existing writeup or draft to refine, if the user wants to start from one
+13. A Voice of Customer research file or pasted research notes, ideally `.md` or `.txt`
+14. Desired length, if the user wants the short version
+15. Desired output format, if the user wants Markdown instead of HTML
 
 If any required detail is missing, ask for it before drafting. Do not guess, fill gaps, or invent details. If several items are missing, ask for them in one message rather than one by one.
 
@@ -49,6 +52,7 @@ If any required detail is missing, ask for it before drafting. Do not guess, fil
 8. Do not include the business address.
 9. Do not include markdown fences, notes, or explanations outside the requested format.
 10. Use the Local Legends community context to make the profile feel aligned with the website's purpose and audience.
+11. If the user provides a draft, keep it as close as possible to the original and only make surgical edits for quality, accuracy, and compliance.
 
 ## Writing rules
 
@@ -72,6 +76,7 @@ If any required detail is missing, ask for it before drafting. Do not guess, fil
 3. Add a section grounded in customer review themes.
 4. Use headings that help SEO without sounding stuffed.
 5. Close with a steady summary that reinforces trust and the owner's role.
+6. When refining an existing draft, preserve its structure unless a small change is needed to fix a problem or improve flow.
 
 ## Short form override
 
